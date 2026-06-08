@@ -28,7 +28,6 @@ A fully responsive educational platform with dark mode, AI chatbot, enrollment s
 
 ### AI Chatbot
 - 🤖 Smart chatbot with course information
-- 💬 Quick suggestion buttons
 - 📊 Real-time responses about fees, duration, enrollment
 
 ### UI/UX Features
