@@ -4,6 +4,14 @@ A fully responsive educational platform with dark mode, AI chatbot, enrollment s
 
 ---
 
+
+## 🎯 🔄 Live Demo
+🌐 Live Demo URL: 
+
+   https://decodelabs-task-2.vercel.app/
+   
+---
+
 ## ✨ Features
 
 ### Core Features
